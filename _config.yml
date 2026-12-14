@@ -1,3 +1,32 @@
-theme: jekyll-theme-cayman
-title: Mardi Hem
-description: Computer Science ePortfolio | Southern New Hampshire University
+# ---------------------------------------------------------------
+# ---------------------------------------------------------------
+repo_url: "https://github.com/Hempyrean/hempyrean.github.io"
+# The YouTube link to theyour code review video
+code_review_url: "https://www.youtube.com/watch?v=gWuFu8W3t5s"
+# The same video as an embed link
+code_review_embed: "https://www.youtube.com/watch?v=gWuFu8W3t5s"
+# ---------------------------------------------------------------
+
+title: "Mardi Hem | CS 499 ePortfolio"
+author: "Mardi Hem"
+description: "Computer Science capstone ePortfolio, Southern New Hampshire University"
+
+# Code folders
+exclude:
+  - artifacts
+  - README.md
+  - PUBLISHING_STEPS.txt
+
+nav:
+  - title: Self-Assessment
+    url: /
+  - title: Code Review
+    url: /code-review/
+  - title: Original Artifact
+    url: /original-artifact/
+  - title: "1: Software Design"
+    url: /enhancement-one/
+  - title: "2: Algorithms"
+    url: /enhancement-two/
+  - title: "3: Databases"
+    url: /enhancement-three/
